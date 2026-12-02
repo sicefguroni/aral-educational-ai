@@ -58,8 +58,8 @@ graph TD
 
 **1. Installation**
 ```sh
-git clone https://github.com/your-username/aral-ai.git
-cd aral-ai
+git clone https://github.com/sicefguroni/aral-educational-ai.git
+cd aral-educational-ai
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -67,22 +67,22 @@ pip install -r requirements.txt
 
 **2. Environment Setup**
 Create `.env` file in the root directory:
-```ssh
+```sh
 GROQ_API_KEY=gsk_your_actual_api_key_here
 ```
 
-**3. Running the applcication**
+**3. Running the application**
 **Option A: Web UI (Recommended)**
-```ssh
+```sh
 streamlit run app_ui.py
 ```
 _Access the app at http://localhost:8501_
 **Option B: Terminal Mode First, process your PDF (place it in data/sample_module.pdf)**
-```ssh
+```sh
 python create_db.py
 ```
 Then run the chat:
-```ssh
+```sh
 python app_terminal.py
 ```
 
